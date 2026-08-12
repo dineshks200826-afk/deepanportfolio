@@ -1,0 +1,32 @@
+.me{
+    text-align: center;
+    color:whitesmoke;
+    background-color: black;
+}
+
+body{
+    background-color: bisque;
+
+}
+#contact{
+    color:aquamarine;
+    text-align: center;
+    background-color: black;
+}
+header{
+    color: rgb(181, 236, 125);
+    padding:10px;
+  letter-spacing: 2px;
+  z-index: 1%;
+}
+img{
+    border-radius:85%;
+}
+ a:hover{
+            color:aquamarine;
+           }
+@media screen and (min-width:600px){
+    body{
+    background-color:blueviolet;
+}
+}
